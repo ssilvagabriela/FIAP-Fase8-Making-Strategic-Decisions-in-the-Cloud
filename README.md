@@ -1,0 +1,2 @@
+# FIAP-Fase8-Making-Strategic-Decisions-in-the-Cloud
+Projeto da Fase 1 – Making Decisions in the Cloud: criação de um Data Mart de estoque para a empresa Melhores Compras com modelagem Star Schema. Inclui scripts DDL para criação e remoção de tabelas, dicionário de dados e análise de custos de migração cloud, com memória de cálculo, projeção de crescimento de 30% ao ano e comparativo de provedores.
